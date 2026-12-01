@@ -61,7 +61,7 @@ My goal: build clean, useful and maintainable software that solves real problems
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Harish1005&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Harish1005&show_icons=true&theme=github_dark&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Harish1005&theme=github-dark-blue&hide_border=true)
 
@@ -71,7 +71,7 @@ My goal: build clean, useful and maintainable software that solves real problems
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harish1005&theme=github-compact&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Harish1005&theme=github-compact&hide_border=true)
 
 </div>
 
