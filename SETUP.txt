@@ -1,0 +1,5 @@
+1. Create a PUBLIC GitHub repository named exactly: Harish1005
+2. Extract this ZIP. Upload README.md, assets/, and .github/workflows/snake.yml to the repository root.
+3. In the repo, open Settings > Actions > General and ensure workflows have permission to write to the repository if required.
+4. Commit the files. The README will appear on your GitHub profile.
+5. Open Actions > Generate contribution snake and run it once manually. The snake graphic will be published to the output branch; the README image should then render.
