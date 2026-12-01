@@ -51,7 +51,7 @@ My goal: build clean, useful and maintainable software that solves real problems
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,wordpress,shopify,php,python,fastapi,mongodb,postgres,mysql,git,github,linux,nginx)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,wordpress,php,python,fastapi,mongodb,postgres,mysql,git,github,linux,nginx)](https://skillicons.dev)
 
 </div>
 
