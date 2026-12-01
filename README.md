@@ -5,7 +5,7 @@
 
 <br/>
 
-<h2 align="center">Namaste 👋 I'm Harish</h2>
+<h2 align="center">👋 I'm Harish</h2>
 
 ---
 
