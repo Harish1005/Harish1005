@@ -30,7 +30,7 @@ My goal: build clean, useful and maintainable software that solves real problems
 
 </td>
 <td width="32%" align="center">
-<img src="assets/about-rt.png" width="250" alt="Monochrome pixel astronaut artwork"/>
+<img src="assets/about-art.png" width="250" alt="Monochrome pixel astronaut artwork"/>
 </td>
 </tr>
 </table>
