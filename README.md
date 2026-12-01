@@ -1,150 +1,99 @@
 
 <div align="center">
-
-# Harish M H
-
-### Web Developer | ERP Developer | WordPress & Shopify
-
-Building web applications, eCommerce solutions and business automation systems.
-
+  <img src="assets/banner.png" width="100%" alt="Profile Banner"/>
 </div>
 
----
+<br/>
 
-## 👋 About Me
-
-- 💻 Web Developer focused on web applications and business solutions
-- 🌐 Building websites using WordPress, React and modern web technologies
-- 🛒 Shopify storefront development and eCommerce integrations
-- ⚙️ Working with ERP systems, APIs and business automation
-- 🚀 Interested in SaaS architecture, scalable systems and software engineering
-- 📚 Continuously learning system architecture and backend development
+<h2 align="center">Namaste 👋 I'm Harish</h2>
 
 ---
 
-## 🛠️ Tech Stack
+## 🔗 Know About Me
+
+<table>
+<tr>
+<td width="35%" align="center">
+<img src="assets/profile.gif" width="220" alt="Developer profile animation"/>
+</td>
+<td width="65%">
+
+### Hey there! I'm Harish
+
+I'm a Web Developer focused on building websites, eCommerce solutions and business applications.
+
+- 🌐 Developing modern web applications
+- 🛒 Working with WordPress & Shopify
+- ⚙️ Building ERP and business workflow systems
+- 🔌 API integrations and automation
+- 🚀 Exploring Software Architecture and SaaS
+- 📚 Constantly learning and building
+
+**⚙️ Tech Stack**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔗 Top Projects
+
+<table>
+<tr>
+<td width="80%">
+
+- **[ERP & Business Applications](https://github.com/Harish1005)**
+
+  Developing business management workflows, modules and integrations.
+
+- **[Web Development Projects](https://github.com/Harish1005)**
+
+  Modern web interfaces and responsive applications.
+
+- **[eCommerce Solutions](https://github.com/Harish1005)**
+
+  Shopify storefronts, WordPress websites and eCommerce integrations.
+
+- **[Portfolio](https://mhharish-portfolio.netlify.app/)**
+
+  Explore my projects and development work.
+
+</td>
+<td width="20%" align="center">
+
+<img src="assets/project.gif" width="120" alt="Coding animation"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔗 Connect
 
 <div align="center">
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harish1005)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harish-mh/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-555555?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mhharish-portfolio.netlify.app/)
 
 </div>
 
----
-
-## 🚀 What I Work On
-
-<details open>
-<summary><b>🌐 Web Development</b></summary>
-
-- Responsive websites
-- React applications
-- Modern UI development
-- Frontend optimization
-- API integration
-
-</details>
-
-<details>
-<summary><b>🛒 eCommerce Development</b></summary>
-
-- Shopify storefronts
-- Shopify customization
-- WordPress eCommerce
-- Product integrations
-- Store optimization
-
-</details>
-
-<details>
-<summary><b>⚙️ ERP & Business Applications</b></summary>
-
-- ERP module development
-- Business workflow automation
-- REST API development
-- Authentication and access control
-- Database design
-- Reporting and operational systems
-
-</details>
-
-<details>
-<summary><b>🚀 Deployment & Infrastructure</b></summary>
-
-- Linux VPS
-- Nginx
-- GitHub Actions
-- CI/CD
-- Server configuration
-- SSL and domain configuration
-
-</details>
+> Code is never finished. It only becomes slightly better over time.
+>
+> Every project is another opportunity to learn, solve problems, and build something useful.
 
 ---
 
-## 🧠 How I Approach Development
-
-| Requirement | My Approach |
-|---|---|
-| Repetitive tasks | Automation and reusable solutions |
-| Complex business workflows | Modular architecture |
-| Website development | Responsive and maintainable UI |
-| API integrations | Reliable backend logic |
-| Deployment | CI/CD and version control |
-| ERP development | Role-based business workflows |
-| Performance | Optimization and efficient architecture |
-| Learning | Practical implementation |
-
----
-
-## 📊 GitHub Statistics
+## 🔗 Contribution
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Harish1005&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Harish1005&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harish1005&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harish-mh/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mhharish-portfolio.netlify.app/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harish1005)
-
-</div>
-
----
-
-<div align="center">
-
-### Building. Learning. Improving.
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harish1005&theme=github-dark&hide_border=true)
 
 </div>
